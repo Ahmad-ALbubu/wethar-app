@@ -1,0 +1,2 @@
+C:/Users/Lenovo/OneDrive/Desktop/Weather-app-master/wethar/android/app/.cxx/Debug/296n1s70/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/Lenovo/OneDrive/Desktop/Weather-app-master/wethar/android/app/.cxx/Debug/296n1s70/x86_64/CMakeFiles/rebuild_cache.dir
